@@ -1,0 +1,13 @@
+name: podcastfy
+id: ari:cloud:compass:a5fd7e86-1037-4957-88e1-656b1179d617:component/30307f94-33fc-4613-b40d-651fee166c5e/357b7b64-358b-4867-864a-c5ae65770a17
+description: 'An Open Source Python alternative to NotebookLM''s podcast feature: Transforming Multimodal Content into Captivating Multilingual Audio Conversations with GenAI'
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links: []
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
